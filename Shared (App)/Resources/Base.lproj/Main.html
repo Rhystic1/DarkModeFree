@@ -10,11 +10,42 @@
     <script src="../Script.js" defer></script>
 </head>
 <body>
-    <img src="../Icon.png" width="128" height="128" alt="DarkModeFree Icon">
-    <p class="platform-ios">You can turn on DarkModeFree’s Safari extension in Settings.</p>
-    <p class="platform-mac state-unknown">You can turn on DarkModeFree’s extension in Safari Extensions preferences.</p>
-    <p class="platform-mac state-on">DarkModeFree’s extension is currently on. You can turn it off in Safari Extensions preferences.</p>
-    <p class="platform-mac state-off">DarkModeFree’s extension is currently off. You can turn it on in Safari Extensions preferences.</p>
-    <button class="platform-mac open-preferences">Quit and Open Safari Extensions Preferences…</button>
+    <main class="shell">
+        <section class="hero card">
+            <img src="../Icon.png" width="104" height="104" alt="DarkModeFree Icon">
+            <div class="eyebrow">Safari Extension</div>
+            <h1>DarkModeFree</h1>
+            <p class="intro">DarkModeFree gives bright websites a dark appearance using dynamic color remapping, a smart invert fallback, and per-site controls from Safari's toolbar popup.</p>
+        </section>
+
+        <section class="card status-card">
+            <div class="status-label">Extension status</div>
+            <p class="platform-ios">Turn on DarkModeFree in Settings &gt; Safari &gt; Extensions, then open any website and use the toolbar popup to choose a mode for that site.</p>
+            <p class="platform-mac state-unknown">Enable DarkModeFree in Safari Settings, then use the toolbar popup to switch between dynamic dark mode, smart invert, and site-specific exceptions.</p>
+            <p class="platform-mac state-on">DarkModeFree is enabled. Open Safari, click the toolbar button, and fine-tune any site without leaving the page.</p>
+            <p class="platform-mac state-off">DarkModeFree is installed but currently turned off. Enable it in Safari Settings to start darkening pages.</p>
+            <button class="platform-mac open-preferences">Open Safari Settings...</button>
+        </section>
+
+        <section class="card details-grid">
+            <div>
+                <h2>What it does</h2>
+                <ul>
+                    <li>Darkens light pages with a dynamic theme engine.</li>
+                    <li>Falls back to smart invert for sites that need it.</li>
+                    <li>Lets you disable or override the mode per site.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>Best first steps</h2>
+                <ul>
+                    <li>Enable the extension in Safari Settings.</li>
+                    <li>Pin the toolbar button for faster access.</li>
+                    <li>Use the popup to save site-specific rules.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

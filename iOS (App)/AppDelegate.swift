@@ -2,7 +2,7 @@
 //  AppDelegate.swift
 //  iOS (App)
 //
-//  Created by Antonio M Buonomo on 27/04/2026.
+//  Created by Rhystic1 on 27/04/2026.
 //
 
 import UIKit

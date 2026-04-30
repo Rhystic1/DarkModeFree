@@ -114,9 +114,14 @@
 				Resources/content.js,
 				Resources/images,
 				Resources/manifest.json,
+				Resources/options.css,
+				Resources/options.html,
+				Resources/options.js,
 				Resources/popup.css,
 				Resources/popup.html,
 				Resources/popup.js,
+				Resources/settings.js,
+				Resources/theme-engine.js,
 				SafariWebExtensionHandler.swift,
 			);
 			target = FF2CD8382F9F8A81000A3196 /* DarkModeFree Extension (iOS) */;
@@ -129,9 +134,14 @@
 				Resources/content.js,
 				Resources/images,
 				Resources/manifest.json,
+				Resources/options.css,
+				Resources/options.html,
+				Resources/options.js,
 				Resources/popup.css,
 				Resources/popup.html,
 				Resources/popup.js,
+				Resources/settings.js,
+				Resources/theme-engine.js,
 				SafariWebExtensionHandler.swift,
 			);
 			target = FF2CD8422F9F8A81000A3196 /* DarkModeFree Extension (macOS) */;

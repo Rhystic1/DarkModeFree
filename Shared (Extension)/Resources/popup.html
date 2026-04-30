@@ -1,11 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DarkModeFree</title>
     <link rel="stylesheet" href="popup.css">
     <script type="module" src="popup.js"></script>
 </head>
 <body>
-    <strong>Hello World!</strong>
+    <main class="app">
+        <header class="hero">
+            <p class="eyebrow">Dark mode for Safari</p>
+            <h1>DarkModeFree</h1>
+            <p class="summary">Dynamic page darkening, smart invert fallback, and per-site controls for bright websites.</p>
+        </header>
+
+        <section class="panel">
+            <label class="switch-row">
+                <div>
+                    <span>Enabled</span>
+                    <small>Turn DarkModeFree on for supported pages.</small>
+                </div>
+                <input id="enabled" type="checkbox" role="switch">
+            </label>
+
+            <label class="switch-row">
+                <div>
+                    <span>Follow system theme</span>
+                    <small>Pause darkening when macOS is in light appearance.</small>
+                </div>
+                <input id="follow-system" type="checkbox" role="switch">
+            </label>
+
+            <label class="field">
+                <span>Default mode</span>
+                <select id="default-mode">
+                    <option value="dynamic">Dynamic</option>
+                    <option value="invert">Smart invert</option>
+                </select>
+            </label>
+        </section>
+
+        <section id="site-panel" class="panel site-panel">
+            <div class="section-heading">
+                <h2>This Site</h2>
+                <p id="site-host">Checking active tab...</p>
+            </div>
+
+            <label class="switch-row">
+                <div>
+                    <span>Enable on this site</span>
+                    <small id="site-scope">Uses your default mode unless you override it.</small>
+                </div>
+                <input id="site-enabled" type="checkbox" role="switch">
+            </label>
+
+            <label class="field">
+                <span>Site mode</span>
+                <select id="site-mode">
+                    <option value="dynamic">Dynamic</option>
+                    <option value="invert">Smart invert</option>
+                </select>
+            </label>
+
+            <div class="actions">
+                <button id="reset-site" type="button" class="secondary">Use default</button>
+                <button id="open-options" type="button" class="ghost">Manage site rules</button>
+            </div>
+        </section>
+
+        <footer class="status-bar">
+            <p id="status-message">Checking page status...</p>
+        </footer>
+    </main>
 </body>
 </html>

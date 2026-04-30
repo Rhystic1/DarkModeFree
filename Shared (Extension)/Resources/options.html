@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DarkModeFree Site Rules</title>
+    <link rel="stylesheet" href="options.css">
+    <script type="module" src="options.js"></script>
+</head>
+<body>
+    <main class="layout">
+        <header class="hero">
+            <p class="eyebrow">DarkModeFree</p>
+            <h1>Site Rules</h1>
+            <p class="intro">Choose which sites use dynamic darkening, smart invert, or stay untouched. Saved rules apply to the hostname you enter and its subdomains.</p>
+        </header>
+
+        <section class="panel add-panel">
+            <h2>Add Rule</h2>
+            <form id="add-form" class="add-form">
+                <label class="field">
+                    <span>Domain or URL</span>
+                    <input id="hostname" name="hostname" type="text" placeholder="example.com" autocomplete="off" spellcheck="false">
+                </label>
+
+                <label class="field compact">
+                    <span>Mode</span>
+                    <select id="mode" name="mode">
+                        <option value="dynamic">Dynamic</option>
+                        <option value="invert">Smart invert</option>
+                        <option value="off">Off</option>
+                    </select>
+                </label>
+
+                <button type="submit">Save rule</button>
+            </form>
+
+            <p id="feedback" class="feedback" aria-live="polite"></p>
+        </section>
+
+        <section class="panel rules-panel">
+            <div class="panel-heading">
+                <h2>Saved Rules</h2>
+                <p id="rule-count">0 rules</p>
+            </div>
+
+            <div id="empty-state" class="empty-state" hidden>
+                <strong>No site-specific rules yet.</strong>
+                <p>Use the Safari toolbar popup on any page or add a hostname here.</p>
+            </div>
+
+            <div id="rules" class="rules"></div>
+        </section>
+    </main>
+</body>
+</html>
